@@ -4,21 +4,32 @@
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "node ./scripts/build.mjs",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "better-auth:migrate": "npx @better-auth/cli generate",
+    "db:generate": "npx prisma generate",
+    "db:migrate:dev": "npx prisma migrate dev",
+    "db:migrate:prod": "npx prisma migrate deploy"
   },
   "dependencies": {
     "@hono/eslint-config": "^2.0.5",
     "@hono/node-server": "^1.19.9",
     "@hono/zod-openapi": "^1.2.0",
+    "@prisma/adapter-pg": "^7.2.0",
+    "@prisma/client": "^7.2.0",
     "@scalar/hono-api-reference": "^0.9.34",
+    "better-auth": "^1.4.16",
+    "dotenv": "^17.2.3",
     "hono": "^4.11.4",
+    "pg": "^8.17.1",
     "zod": "^4.3.5"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
-    "@types/node": "^20.11.17",
+    "@types/node": "^20.19.30",
+    "@types/pg": "^8.16.0",
     "esbuild": "^0.27.2",
-    "tsx": "^4.7.1",
-    "typescript": "^5.8.3"
+    "prisma": "^7.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.2"
   }
 }
