@@ -1,5 +1,5 @@
 import type { ErrorHandler } from 'hono'
-import { fail } from '../lib/response.js'
+import { fail } from '../lib/response'
 
 export const errorHandler: ErrorHandler = (err, c) => {
   // eslint-disable-next-line no-console
