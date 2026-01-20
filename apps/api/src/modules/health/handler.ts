@@ -9,7 +9,7 @@ export function healthHandler() {
     return ok(
       c,
       {
-        status: 'ok',
+        status: 'ok' as const,
         uptime_ms: now - startedAt,
         timestamp: new Date(now).toISOString(),
       },
