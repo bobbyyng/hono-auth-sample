@@ -9,10 +9,10 @@ const HealthDataSchema = z.object({
 })
 
 const HealthResponseSchema = z.object({
-  status_code: z.number(),
-  data: HealthDataSchema,
-  message: z.string(),
-  meta: z.record(z.string(), z.unknown()).nullable(),
+  status_code: z.number().openapi({ example: 200 }),
+  data: HealthDataSchema.openapi({ example: { status: 'ok', uptime_ms: 1000, timestamp: '2021-01-01T00:00:00.000Z' } }),
+  message: z.string().openapi({ example: 'OK' }),
+  meta: z.record(z.string(), z.unknown()).nullable().openapi({ example: { version: '1.0.0' } }),
 })
 
 const getHealthRoute = createRoute({
