@@ -1,7 +1,8 @@
 {
   "name": "hono-auth-sample",
   "version": "0.1.0",
-  "keywords": [
+  "description": "A monorepo for a modern API application with authentication, API versioning, and comprehensive tooling pre-configured.",
+  "topics": [
     "turborepo",
     "hono",
     "Prisma",
