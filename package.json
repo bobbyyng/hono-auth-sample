@@ -4,7 +4,11 @@
   "keywords": [
     "turborepo",
     "hono",
+    "Prisma",
     "auth",
+    "Better Auth",
+    "PostgreSQL",
+    "OpenAPI",
     "sample"
   ],
   "private": true,
