@@ -1,4 +1,5 @@
 import { OpenAPIHono, createRoute, z } from '@hono/zod-openapi'
+import { getAPIVersionPath } from '../../lib/version'
 import { healthHandler } from './handler'
 
 const HealthDataSchema = z.object({
@@ -16,7 +17,7 @@ const HealthResponseSchema = z.object({
 
 const getHealthRoute = createRoute({
   method: 'get',
-  path: '/health',
+  path: `${getAPIVersionPath()}/health`,
   tags: ['Health'],
   responses: {
     200: {
