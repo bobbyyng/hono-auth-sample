@@ -1,9 +1,17 @@
 {
   "name": "hono-auth-sample",
+  "version": "0.1.0",
+  "keywords": [
+    "turborepo",
+    "hono",
+    "auth",
+    "sample"
+  ],
   "private": true,
   "scripts": {
     "build": "turbo run build",
-    "dev": "turbo run dev --filter=api",
+    "dev": "turbo run dev",
+    "dev:api": "turbo run dev --filter=api",
     "lint": "turbo run lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "check-types": "turbo run check-types"
@@ -15,6 +23,6 @@
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
-    "node": ">=18"
+    "node": ">=25"
   }
 }
